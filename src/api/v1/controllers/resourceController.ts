@@ -24,15 +24,19 @@ export const createResource = (req: Request, res: Response) => {
        
        if(partialResource.title === undefined){
               res.status(HTTP_STATUS.BAD_REQUEST).json({"message": "Missing required field: title"});
+              return;
        }
        if(partialResource.type === undefined){
               res.status(HTTP_STATUS.BAD_REQUEST).json({"message": "Missing required field: type"});
+              return;
        }
        if(partialResource.url === undefined){
               res.status(HTTP_STATUS.BAD_REQUEST).json({"message": "Missing required field: url"});
+              return;
        }
        if(partialResource.description === undefined){
               res.status(HTTP_STATUS.BAD_REQUEST).json({"message": "Missing required field: description"});
+              return;
        }
 
        const createResouce: Resource = resourceService.createResource(partialResource);
