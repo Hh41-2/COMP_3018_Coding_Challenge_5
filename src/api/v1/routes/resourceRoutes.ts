@@ -9,7 +9,7 @@ router.get("/health", healthCheck);
  * /resources:
  *   get:
  *     summary: Retrieve a list of resources 
- *     tags: [Resource]
+ *     tags: [Resources]
  *     parameters:
  *     responses:
  *       '200':
